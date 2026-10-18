@@ -1,9 +1,7 @@
 name: Deploy University Website
 
+# automatic deploy on push is disabled, run manually from the Actions tab if needed
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 permissions:
